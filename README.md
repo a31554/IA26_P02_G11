@@ -21,7 +21,6 @@ de aprendizagem automática **implementadas de raiz**.
 │   ├── 02_classify.ipynb            # árvore de decisão (do zero)
 │   ├── 03_clusters.ipynb            # K-Means (do zero)
 │   └── 04_assoc_rules.ipynb         # Apriori (do zero)
-├── criar_zip.py                     # cria o ZIP de submissão
 └── README.md
 ```
 
