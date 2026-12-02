@@ -1,40 +1,41 @@
-PROJETO 02 - INTELIGENCIA ARTIFICIAL
-Grupo: G11
+# IA26_P02_G11 — Projeto 02 de Inteligência Artificial
 
-REPOSITORIO GITHUB (privado)
-Nome:  IA26_P02_G11
-Link:  https://github.com/<UTILIZADOR>/IA26_P02_G11
-(O docente foi adicionado ao repositorio como colaborador.)
+Análise de risco de crédito com o dataset **Statlog (German Credit Data)** (UCI), aplicando três técnicas
+de aprendizagem automática **implementadas de raiz**.
 
-ELEMENTOS DO GRUPO
-- Afonso Macedo, n.o 31554
-- Diogo Rocha, n.o 29339
-- Henrique Ribeiro, n.o 29325
-- Rafael Matos, n.o 29343
+## Grupo
+| Nome | Número |
+|---|---|
+| Afonso Macedo | 31554 |
+| Diogo Rocha | 29339 |
+| Henrique Ribeiro | 29325 |
+| Rafael Matos | 29343 |
 
-DATASET
-Statlog (German Credit Data) - UCI Machine Learning Repository
-https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data
-1000 clientes de um banco, 20 variaveis e a classe (bom ou mau pagador).
+## Estrutura
+```
+├── data/
+│   ├── german_credit.csv            # códigos originais
+│   └── german_credit_legivel.csv    # categorias em texto
+├── notebooks/
+│   ├── 01_eda.ipynb                 # análise exploratória
+│   ├── 02_classify.ipynb            # árvore de decisão (do zero)
+│   ├── 03_clusters.ipynb            # K-Means (do zero)
+│   └── 04_assoc_rules.ipynb         # Apriori (do zero)
+├── criar_zip.py                     # cria o ZIP de submissão
+└── README.md
+```
 
-CONTEUDO DO ZIP
-notebooks/01_eda.ipynb          Analise exploratoria de dados
-notebooks/02_classify.ipynb     Classificacao (arvore de decisao implementada de raiz)
-notebooks/03_clusters.ipynb     Clustering (K-Means implementado de raiz)
-notebooks/04_assoc_rules.ipynb  Regras de associacao (Apriori implementado de raiz)
-data/german_credit.csv          Dataset com os codigos originais
-data/german_credit_legivel.csv  Dataset com categorias em texto (usado nos notebooks)
-readme.txt                      Este ficheiro
+## Como executar
+```
+pip install numpy pandas matplotlib seaborn jupyter
+jupyter notebook notebooks/
+```
+Executar os notebooks por ordem (01 a 04).
 
-COMO EXECUTAR
-1. Descompactar o ZIP mantendo as pastas notebooks/ e data/ lado a lado.
-2. Instalar as bibliotecas: pip install numpy pandas matplotlib seaborn jupyter
-3. Abrir os notebooks na pasta notebooks/ e executar de cima para baixo
-   (Run All). Sugestao de ordem: 01, 02, 03, 04.
-   Cada notebook demora menos de 1 minuto.
-
-NOTAS
-- A arvore de decisao, o K-Means e o Apriori foram implementados de raiz.
-  Usa-se numpy e pandas apenas para manipular dados, e matplotlib/seaborn para graficos.
-- Os notebooks incluem um anexo opcional que compara com scikit-learn/mlxtend
-  apenas para validar a implementacao. Nao e necessario para executar o projeto.
+## Resumo
+| Notebook | Objetivo | Resultado principal |
+|---|---|---|
+| 01_eda | Conhecer os dados e preparar decisões | ✏️ |
+| 02_classify | Prever maus pagadores | ✏️ |
+| 03_clusters | Segmentar clientes | ✏️ |
+| 04_assoc_rules | Descobrir combinações associadas ao incumprimento | ✏️ |
