@@ -32,9 +32,9 @@ jupyter notebook notebooks/
 Executar os notebooks por ordem (01 a 04).
 
 ## Resumo
-| Notebook | Objetivo | Resultado principal |
+| Notebook | Objetivo |
 |---|---|---|
-| 01_eda | Conhecer os dados e preparar decisões | ✏️ |
-| 02_classify | Prever maus pagadores | ✏️ |
-| 03_clusters | Segmentar clientes | ✏️ |
-| 04_assoc_rules | Descobrir combinações associadas ao incumprimento | ✏️ |
+| 01_eda | Conhecer os dados e preparar decisões |
+| 02_classify | Prever maus pagadores |
+| 03_clusters | Segmentar clientes |
+| 04_assoc_rules | Descobrir combinações associadas ao incumprimento |
