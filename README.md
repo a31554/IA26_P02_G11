@@ -61,7 +61,7 @@ estão fixas (`SEED = 42`), por isso os resultados são reproduzíveis.
 - O recall da árvore é baixo (35%) e o teste tem apenas 60 maus pagadores, pelo que as diferenças entre modelos no teste são sensíveis à amostra.
 - As silhouettes do K-Means são baixas para todos os K (0,15 a 0,19): os segmentos sobrepõem-se.
 - As regras de incumprimento têm suporte de 5% a 8% e confiança máxima de cerca de 62%: são sinais de alerta, não critérios automáticos.
-- Os três métodos convergem: `conta_corrente` (sobretudo «sem conta»), duração e montante do crédito e poupanças são os fatores mais associados ao risco.
+- A **duração do crédito** está associada ao risco nos três métodos. A `conta_corrente` é central na árvore de decisão (primeira divisão) e nas regras de associação (saldo negativo ligado ao incumprimento, «sem conta» ao bom pagamento), mas não foi usada na construção dos clusters. As regras mostram ainda que poupanças baixas, combinadas com outros fatores, aparecem associadas ao incumprimento.
 
 ## Requisitos do guião cumpridos
 | Requisito | Onde |
