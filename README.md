@@ -27,11 +27,14 @@ aprendizagem automática **implementadas de raiz** (sem bibliotecas de ML): árv
 │   ├── german_credit.csv
 │   └── german_credit_legivel.csv
 ├── notebooks/
+│   ├── 00_projeto02.ipynb       # introdução, objetivos e conclusões
 │   ├── 01_eda.ipynb             # análise exploratória + objetivos de negócio (entrega preliminar)
 │   ├── 02_classify.ipynb        # árvore de decisão de raiz
 │   ├── 03_clusters.ipynb        # K-Means de raiz
 │   └── 04_assoc_rules.ipynb     # Apriori de raiz
+├── requirements.txt 
 └── README.md
+
 ```
 
 ## Como executar
