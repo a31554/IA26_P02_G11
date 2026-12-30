@@ -76,3 +76,6 @@ estão fixas (`SEED = 42`), por isso os resultados são reproduzíveis.
 ## Bibliotecas usadas
 `numpy` e `pandas` (manipulação de dados) e `matplotlib` / `seaborn` (gráficos). Toda a lógica dos algoritmos,
 das métricas, da divisão treino/teste e da validação cruzada está escrita pelo grupo.
+
+Link do Github:
+https://github.com/a31554/IA26_P02_G11.git
